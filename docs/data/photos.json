@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T11:45:31Z",
+ "generated_at": "2026-12-01T11:51:52Z",
  "note": "Images published by each property's own website or listing (or, failing that, the one Google shows for it), displayed from their servers. Not stored here.",
  "photos": {
   "amble-inn": {
@@ -10,27 +10,27 @@
    "checked": "2026-11-26"
   },
   "americinn-dickinson": {
-   "src": "https://www.wyndhamhotels.com/is/image/WyndhamProd/52013_exterior_view_1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "w": 1600,
-   "h": 1073,
+   "src": "https://www.wyndhamhotels.com/is/image/WyndhamProd/52013_exterior_view_1?wid=1280&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
+   "w": 1280,
+   "h": 858,
    "page": "https://www.wyndhamhotels.com/hotels/52013",
    "from": "page",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "americinn-medora": {
-   "src": "https://www.wyndhamhotels.com/is/image/WyndhamProd/52018_lobby_view_1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "w": 1600,
-   "h": 1067,
+   "src": "https://www.wyndhamhotels.com/is/image/WyndhamProd/52018_lobby_view_1?wid=1280&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
+   "w": 1280,
+   "h": 854,
    "page": "https://www.wyndhamhotels.com/americinn/medora-north-dakota/americinn-lodge-and-suites-medora/overview",
    "from": "page",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "astoria-hotel": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxY8Eg_C_HcApV9wrIRn_YQHgbBbQc5wp59YMGcEDE7qsDp4wwlFaS4j3yzZJodqHJjH6lkVQRG3jS1WeYNPiUq7dOC6gp8kur0LXKI_TlpsR5wj8qL6XTL_H8yX8hk8fVmJq3=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0zl4KnW5CFzrWhPcxKIlmBLE_KyyFegWJpY6y6RvkxMkS88c77ckddSh-fKbEsBhl4DNljR42UjTiHlUtbl64LRBCme6CPRmY4drGl3Obst9pbKUY2ICXAHoARNj6e4JKXmHDA2ZD8VdxSlkyomIX_0Wcy5UPlaqlbHcYDWOgy2N1o7KgV0tc=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "badlands-motel": {
    "src": "https://medora.com/wp-content/uploads/2022/11/Badlands-Single-Bedroom-11-scaled.jpg",
@@ -38,7 +38,7 @@
    "h": 1707,
    "page": "https://medora.com/badlandsmotel/",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "bar-x-guest-ranch": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5BJPoYbq2tTz3BqxPwnNJdJ8LdsvG79zic5YywZtgbGl9joaVo5qws3LKfQpVYWUdMGcXWiOhKnHStlGc0RWrIBDQ_ghCt2snkVm5Qv72VMj3_YkxxqPuisXs0vlXIedY3crP=w640-h360-n-k-no",
@@ -90,11 +90,11 @@
    "checked": "2026-11-25"
   },
   "candlewood-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYx49RvMJGF0VfZvt1kR09mFZCMsh7dhp1qZY3Qm27RtGkjQ2S6ODJy6cOlpRfu-3aSerpJ4sJyBjMkEbYy02RvGUE6ZDT_KM-7pM78VBbVkBJvG--Ap8w3wBCfhkTvm_0fV3o=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFfA2n_wkiYhsDdQ0mNaHpORIXqOqtGc4g7oxGvRAmJN7tJnyCpL8D1CFKuMlWqc3heqOfdF4c9I4LnnEodl_Rfx26aJDvokawT7l9eazP17BjTjvoctNaMDHCNsySLDUn4JZ1Zg=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "coal-creek-campground": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLc--f12BXq2rZCCL0b9twD8yWY2BTM3bXLPSbBaVzczaW71xTd558Xntg31wT3OEzSOHaZZORUgK202i9wi1xQ_CXOcNWzDcG0DAaCr8iUdYO-SVpClk6s9VL0Qe_OuSJyay8BEWQ=w640-h360-n-k-no",
@@ -105,11 +105,11 @@
    "checked": "2026-11-25"
   },
   "comfort-inn-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDbLDbD5mCRrVD6tsFcyyVEGaWC2yXnarAgTw3te-azL23iaytnq0jtBpQGbIJKbwAaHlk-Z3TL8wZrHVf5Hu-6vXoVX8dV053DrwfkHTgmgbOGTs4yKhxOxCcGXCc1MEQlRvbig=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9_p02uTJ3V6ZugGUMD-TFbtSqnVYNlZT8pdc6MoVNddgXNayXPSqEVAwyGYohk5rGnghKtvIC9d8sfqckv3aFbVIImhu_K0vqMEvXHFOiVNYQCtEFT734hVHMd4JRi7JWJy6yEg=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "cottonwood-campground": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcujWcTesk9bbi_04H4jeUHjLPqPtDvVlibnDptnB56awclnjbuaviMqFt_QpRI1uBIOPZZm-1Cr2sE2s9qdAAm4O1gkhfYE1M5hklFdYUUIHc2VxWo0owuYnccwdry7sP4MJ1L=w640-h360-n-k-no",
@@ -145,11 +145,11 @@
    "checked": "2026-11-25"
   },
   "dakota-place-lodge": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEh3M5-DB3QTZ1tVNG05qwnwU-NfImf_AvlcX-qOAAR-GX7eTsT9s7LOCG5WUULT8BwbmXYs2uOuvS0D6ONMARBRFWZO9K2B8jW1AdDXcxnqzqSaxKmVFLW8N4GRQilM1EUnoM=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLei9dC7PFTVhWou4zpiBS3T1viFfSUCcrve8dP63KYG20HGDWf9vY6fzBnqjxnsHqQEymbIvQlNC0xNE7abghWxTSbIGt599YW641fUlO8N5Xqy4W7fzsnf1q_ClB7Kc7bjLLu4=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "dickinson-inn": {
    "src": "https://img1.wsimg.com/isteam/ip/c0cec538-3fce-4588-b80c-4cf703875a02/Dickinson.jpg",
@@ -157,7 +157,7 @@
    "h": 500,
    "page": "https://dickinsoninn.com/",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "dry-creek-hideaway": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9QAtTDC1j0dMhepOATg6R9JUEAA5piW1oaMPa-zAL39OfKrCA5BoUxDWoF9nrA-sQM2Hzyd4_rQwfJfD7XsLDgf4pyzHFx6Qa6s2h7FtiEXlBD__wD5l3icTJ4LXqAEclNkNXqWhhMYKC=w640-h360-n-k-no",
@@ -173,14 +173,14 @@
    "h": 534,
    "page": "https://medora.com/elkhornquarters/",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "hampton-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqyZ1i8JkMRtYbaOgnZOezFf9ZAWExI-jRpBg0qnKoyoDTWF16Q1PzMBUfeXEzePvzE_dW9u3_8M_Isw0Dj1n6Sf1oeluZlqB3z645SHv4tLCwTTm1x0XK0YvGm43XrGUAvDoRZpOyWo8J=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdF-oCPVSAtyD5P1_MfehU-kQX7VLelUQP2dsu8RAld2oSMxVnJSil7DVjmqHgekmTPgjwmksLM5e-JOLWhT_5QKwZHM6OK40emicjgkVX92vbhOaC3rg_hIIvXEulYCiO9TKgx=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "hawthorn-dickinson": {
    "src": "https://www.wyndhamhotels.com/content/dam/creative-images/en-us/um/text/3x2/whr_3x2_text_travel_packages_family_airport_oct24.jpg",
@@ -188,7 +188,7 @@
    "h": 1200,
    "page": "https://www.wyndhamhotels.com/hawthorn-extended-stay/dickinson-north-dakota/hawthorn-suites-by-wyndham-dickinson/overview",
    "from": "page",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "heritage-hotel": {
    "src": "https://www.heritagehotel.co/images/home/king-bed-1.webp",
@@ -196,21 +196,21 @@
    "h": 590,
    "page": "https://heritagehotel.co/",
    "from": "page",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "hie-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQq0vtIDcqjahqen8aVZYw0c7VSUchiJgwI7hg9f0JEh1rFl29AbTSCu4dGj5ZzHnyTUNPe_Bv_godBIFsdwxJUb9hODn5EYlgBJJytUp1Ti2sCt70MNyRjIshKjzSF-x_s1vOmQ=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdj0rnEORWM9w9wIph62xWWbe07igrXruj3FNFT9f3-6Rdj7Wx_0_k7xkjlBXqsLptv8oh7wzTvDShYDd1R_ULQMmIjLsHh99F1wstS3MuAl100lCQW2muRDTMpeZ6up9VbUska=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "hotel-1883": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZ3G0lIKU-9WxbMHdeNQaL4ZbS30GGTK7Rxvgj3IRJopjY2ONRevLgx5Hz9ZOLjLRkK7-ZpdRs8kpdMd_QUU3QRtIULvkUTR9ykOCuow4WkPdYDy3NCRDuiSgMzPmcysN8c5VsptVLVf0=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCcBK7iAnLDcXoJre2rUPPNfHFxzMdKo8G8AT3YdlmA3rOBdO0pFCGlQlk48_4x13fKrmzSPhqPJBthzxf6iu1Hp6w1Tzm3KpesFjAE7Gao4-ncCd7I_aaZSQluTIyDgtWrLSxjWTfwj8=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "kings-guest-ranch": {
    "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0K3-sEs6pab3xgauK58GchDm8MQZ2wEczby_4v0hZPF8hPihuD1S5b80AagyqltJRPMM0CEIyXX3jJ4VprWzZGoIt2v1yW2eA7iDUoR4iUSq3nQQP7hYRGE_vgRG9puPgmR2Wzb6pxCN16cj0ILmVMDh0RTfFIel7ixBQqf7pZ-VhEpKATugpFXA=w640-h360-n-k-no",
@@ -220,11 +220,11 @@
    "checked": "2026-11-25"
   },
   "la-quinta-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_1qPqQPJYyLmaOe-FLpyjEXH_Cqd2syHJSVWpZNbOZDcon-OCU6WTWkQP0kE348_QciakNOMvgQ__ObXLMOSs48zAbKJ5R_zRl-kgcKYT6zU6YcBZzU0dSgCrQStPWCxEsHsgor-4eJ8=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJYvDMHbGHZ8y-rJ3PVSKTzGcjOvokhB3cHMG8Dpk-jd0pJ580FoE2b8k-UNNR8YRfSLsAPo6JjdlxN1wT7FItUOTfgUeznfRuws81hxM4WoDugQdYSIgweNx-xf_Mi9NoTD0gehDa91ho=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "medora-campground": {
    "src": "https://medora.com/wp-content/uploads/2024/04/Campground-MC-RV-Feature-2.jpg",
@@ -232,7 +232,7 @@
    "h": 720,
    "page": "https://medora.com/medoracampground/",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "medora-oasis": {
    "src": "https://images.squarespace-cdn.com/content/v1/6903e0dffe19b372053464ed/a38190b3-b464-4094-aa1a-c6edf30bd0aa/IMG_1871.JPEG",
@@ -250,7 +250,7 @@
    "h": 802,
    "page": "https://www.wyndhamhotels.com/microtel/dickinson-north-dakota/microtel-dickinson/overview",
    "from": "page",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "my-place-dickinson": {
    "src": "https://d1nuhzf7j09t95.cloudfront.net/generalUploads/Exterior-Location-Photos/North-Dakota/Dickinson-ND-DIC/MPHOA_CR_Gallery-1200x700_DIC2.jpg?mode=crop&pos=center-center&w=1200&h=630&q=82&c=ebaf3c1f&v=1dc812b0a13aa1c053041529797dbb8c698ff56c2c83870e34b59a07feb41b17",
@@ -258,7 +258,7 @@
    "h": 630,
    "page": "https://www.myplacehotels.com/my-place-hotel-dickinson-nd",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "north-park-campground": {
    "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2mbAVrT8ZH2oU6BBuyjiKntwYwWvDP8hF5zSGhi3hj3rnMKkXadC65wbClN4Acp61Q6lP_NPFIhWmw945glaFVZtmL6ABHuDdhtlN97eNWQfVIdBPqFK9C2OJwXtxvWecmwPDTCcMKimMLL59WKQYcTB3Ra4FYALO7VvioyYdSREtVDRXCQcpm=w640-h360-n-k-no",
@@ -282,14 +282,14 @@
    "h": 630,
    "page": "https://www.pheasantgrovecampground.com/",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "red-roof-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOzLx6XD1YqawWZpKQ-6Um6Xab0nlxx8AxecQeO7R-M0gWs3svaT6ypjF09AAGAv0OwAeq6R9ygk7x0ZtLgx45Hu0yKCkzzCzMfOYRBV86l0ACZPrqO4o7zXnsdnAOXpR2-DIy=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSQ19A7Op6HcfM-7m17dtwavZ4MFZnS8gUcqQgIvRapdccUDPOeTPhqx1nrdIagsq8Btz28a7E4DdK1DAOYEEC5dvZCUAwuSdyWtcGJFHVpJlsRvHCaz2KG_B3DQHQNGgOC4YZ=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "red-trail-campground": {
    "src": "https://img1.wsimg.com/isteam/ip/fdbf8907-aae2-4cc0-991e-2d7943f2bf38/blob-0010.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=h:1000,cg:true",
@@ -300,11 +300,11 @@
    "checked": "2026-11-25"
   },
   "roosevelt-grand-dakota": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLej1lGi6cqNM6L01osr2EtPPcGpxYw9c8RQQZq0iRTW9It6bDuzOo9mD9yki2rh6TRj-MV3vwd-EUWAem-IWserOqooXZWzXgN9CNebhoF3C6hsqWt5vNMTzjKeKnaT7JZqktJAseolQk4d=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVRxNmvNleR65M15t4Jg3rhm0wPRa52PPp4waHX_q2j77p_wO8joc-DPkHeqs2RCZHlEAUTzRomiLT9iKv3YA2i_BPTO-TaiPSYF9LxyUFFufV1m2NJqumfMiEeGbtThuUH7HZ=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "rough-rider-state-park": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLenM5N9SKLnlStV1iLgIJ1G94Yr_PQJt6gDSrQq8ElwHgQ7H8w_eEqpTRorntBzIFqMTPGA5WjAfQsr_gy2z-oszN1mbwUuA0hIsqr6I9zM13Z2ToQqyvDj6tFw0BY9bI5Se-qkyg=w640-h360-n-k-no",
@@ -328,18 +328,18 @@
    "checked": "2026-11-25"
   },
   "spirit-of-the-badlands": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Pqd_4WPQlkxKNxC4qzuTJ1WwkiWO2jGa6_hn_U2_q4u15YYXbt3JbNog6MLDYSc9U-nT0gsMM322gHKl57W_KA-xA23E6dbmdGE1Y3Q6vbedY5oPVu4hvvfS7UB_uW3AZyFgjleDfhBC49mx9wnZj5hNLFWDIoN1uYLU8OpDh-IalugkDE4bCgA=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1Gn1NrROPUXOf7ONS3AyKh-sWffKMkobsGWP_sskdz_ZW5BTnJaQNCFmQHo9RHOrJWiQ0Dcze4HNKA9ysN2tgvDNgANGNE8-6dD-VV-DVD_V9hgBjOKr5rVOumd2fB0gQRFS602HVD_dZ6gQ8xflZV5pZR1ObTeSxosSkc-23VPJf92krfRI8z_g=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "towneplace-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLd08BVc6cjBXfIx9Q7NiJ3RPCGv_2GJA602kj--lu7ElzXdTuB-4v0gUvRm9sXhGpVEnauh00UBjkzubHq9xGjAkM_xJr2P3kCF9lZjDpB8p-cBUcqiR2630e0QUir6v2n0DhPygeyzOW0B=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWK2PNgZPd2qtyhcxI0IfM98_rlN3dOaMe6qIuXJ1QRveaqkKzmt1pYf5Phk7gYmRtDbU77mgWeqXCGBQ6c_Yo9L4hgUYPrMFKjXtUMHkcnNrdX2t2KquEWFyKHCxaQ5AoELMnBg=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "trappers-campground": {
    "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0wze_zVDetjScBcLbbSHKF86zVBWWpN_C74pU2bOfDusd5IjTPZAXh9wtrMjl7qNOLrVSuvznrV0LVTiKPiUH8gMq6WfGWwtl5-1EREXD_v3PsVQaSJIraWu5p_mYbk6htbkhzN79Ur6tk84aAFN4qFFZFvyErt-V0iTo3rbk65EbwpX2q8Q=w640-h360-n-k-no",
@@ -354,7 +354,7 @@
    "h": 600,
    "page": "https://www.trapperskettle.com/lodging/",
    "from": "preview",
-   "checked": "2026-11-24"
+   "checked": "2026-12-01"
   },
   "wannagan-campground": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnTi2NNciQ0HvK-DyY16XeFfOTwsGL9OLYpabSUfP6FMeSYQ2smWETeuMC1xJZyXGFG9MsF53S23UKNUrq5EEm40so-ijPvMpkcrvn5J-AGFBLh4jT2_fM1YikJxZOQwGneWC7=w640-h360-n-k-no",
@@ -380,34 +380,34 @@
   }
  },
  "misses": {
-  "astoria-hotel": "2026-11-24",
-  "boots-campground": "2026-11-24",
-  "buffalo-gap-campground": "2026-11-24",
+  "astoria-hotel": "2026-12-01",
+  "boots-campground": "2026-12-01",
+  "buffalo-gap-campground": "2026-12-01",
   "buffalo-gap-guest-ranch": "2026-11-27",
-  "candlewood-dickinson": "2026-11-24",
+  "candlewood-dickinson": "2026-12-01",
   "coal-creek-campground": "2026-11-25",
-  "comfort-inn-dickinson": "2026-11-24",
-  "cottonwood-campground": "2026-11-24",
-  "crossings-cabins": "2026-11-24",
-  "crossings-campground": "2026-11-24",
-  "custers-cottage": "2026-11-24",
-  "dakota-place-lodge": "2026-11-24",
+  "comfort-inn-dickinson": "2026-12-01",
+  "cottonwood-campground": "2026-12-01",
+  "crossings-cabins": "2026-12-01",
+  "crossings-campground": "2026-12-01",
+  "custers-cottage": "2026-12-01",
+  "dakota-place-lodge": "2026-12-01",
   "dry-creek-hideaway": "2026-11-25",
-  "hampton-dickinson": "2026-11-24",
-  "hie-dickinson": "2026-11-24",
-  "hotel-1883": "2026-11-24",
-  "la-quinta-dickinson": "2026-11-24",
+  "hampton-dickinson": "2026-12-01",
+  "hie-dickinson": "2026-12-01",
+  "hotel-1883": "2026-12-01",
+  "la-quinta-dickinson": "2026-12-01",
   "north-park-campground": "2026-11-25",
   "patterson-lake": "2026-11-25",
-  "red-roof-dickinson": "2026-11-24",
-  "roosevelt-grand-dakota": "2026-11-24",
+  "red-roof-dickinson": "2026-12-01",
+  "roosevelt-grand-dakota": "2026-12-01",
   "rough-rider-state-park": "2026-11-25",
   "roundup-horse-camp": "2026-11-25",
-  "spirit-of-the-badlands": "2026-11-24",
-  "towneplace-dickinson": "2026-11-24",
+  "spirit-of-the-badlands": "2026-12-01",
+  "towneplace-dickinson": "2026-12-01",
   "wannagan-campground": "2026-11-25",
-  "wannagan-creek-cabins": "2026-11-24",
-  "whispering-pines": "2026-11-24"
+  "wannagan-creek-cabins": "2026-12-01",
+  "whispering-pines": "2026-12-01"
  },
  "listings": {
   "airbnb:1178892400240665803": {
