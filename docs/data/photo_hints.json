@@ -2,134 +2,134 @@
  "note": "First Google Hotels image for each tracked hotel. Used by collector/photos.py as a fallback.",
  "hints": {
   "amble-inn": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3t_4Xa2bWQXEgwFx2ySm69JKR2ccYG4jQjFx7HUty6x0BWqfsig68UVcZ-xLYC78A5u7SJeJ8PjXF6WDno7Ck3EOhoXP5btAfdTAXMljwI--qI6WNpz6BbGsW2Kx_T36JqVXt=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKLqYdM2rx5amoMhaPHviBvyVogeG9ES_R0uYM4ZshWC9a0Lh5XREuKvx7lv_efjCn47H0TGWRakK2cwVZjKlXNsQ8ssPZRtgnRpOGRHdAHmYCMK4KOqnjVm0BqErCQ85b1BS7=w640-h360-n-k-no",
    "name": "Amble Inn",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "americinn-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6QmFKfvVWiH4CLLtmBCyZ9ikJC9LIG-3Gml1PcDMTwoK001M64Z3NizXN6OBGOq3ikI_2cWeFMHtygEFuePx8Q-_-LZ83FdqOH_1TC4Bd071UAdJVblMXKFC9iNBqIqF1pzqwXpva2dkl=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcK2JIQdfwmIyILVzBFwalPz_kAFrXbKTbqzfYELmlsifbU_dV7eNxoJa3RCsm9LH_CUXk73CQ603Ds2msW1eN2aQQmPyjMJvIS9A8gpK0700q8xYZtLYbe35RwTqXaNXgW045XTR2c2nY=w640-h360-n-k-no",
    "name": "AmericInn by Wyndham Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "americinn-medora": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcI0WKTtGabUQU6677bdEP7ij5cDHUiJiiZZPrq2JPBwnpVCBqz1Q56oQzllWLgKQP16riec1W3pmk80p18UB51Ez88lctKeqfIbQzwPoheYrH7_jyP0IrJklegNuqcPXg6yWEw6wO3I-lv=w640-h360-n-k-no",
    "name": "AmericInn by Wyndham Medora",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "astoria-hotel": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0iLXqE1bT1kg-drsHMCF5DSV4mIKiL5KukD4lnXeqqKGCzWPqokbfoKrHfck6K8JRhfEJaAgajgFEjDwxp7B6mZVSUPQ8zOuRqwPoRwrFRepn3fcT5v_2W7Mq_Wa37RgdHtcLjUCsAuLwSUmbJZbKvCi0FLJ37RcaKMFoEwZoKwPcDX3tvhpsm=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2TPxd2Pmh6qCWkEFZe-7OXBgHfy2wLQjt1XB4Sf6MhEXMvXW-ERP9AvG8Up_dSV6WcybI2ywReQEYzwJoBCviFaI5rEi8xOqvfP1JHgW4ptAy-PuGQtD4jX9enZ3Ko1m48kjqzly3Jgh_VX3B1dbMOeUh0JTqSnZ5_ZCRuuQMeMfgFugLEPVY=w640-h360-n-k-no",
    "name": "Astoria Hotel & Event Center",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "bar-x-guest-ranch": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLctObbvSmoZl7uZECqTc7--rmTXknHRv9FJ992ziKdINmWKDQhRKjjMtnNFOcw6LGAwhKhl5POw6xV6o05JP32z1MrN98yQ9hfdeyVT5EsVg9TexP-fpZfY0dIR7RMSXPYYxyJP=w640-h360-n-k-no",
    "name": "Bar X Ranch",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "baymont-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7Qx-IVyWQ60aomzbp7VCbHypqJcz8W92HU6Ul3ujt-oIyvkedlfCRh-e7nV6XqEjyD_8M_RnGDflY_7rBABOy7RAT88s1OZU6YtovwiQrg-Z1iuZ0zn-_oJzSsQcmY7HGOIbMUbbgvvyX=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUv-zFrtwUHJL3lXqQtidQfqcnrpXJFNyC8a7Y0rNL8NeZZIeF5bFLxR9qlQI0LmbNOhb19DXrq0oxU0AC8ReWWLqcuqkIrbhfdI2y4XMOeSVXWyla_Hw9fMN_mkJRdKMpQbG3RkuMF4g=w640-h360-n-k-no",
    "name": "Baymont by Wyndham Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "boots-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1dcqy-fbb4ffoNmb0y-k59kG3bEOkkYvxyGiNmu5jPPpXaP5ywKkLwRtAa5yb8Xp1l5Vin7paSOJ06i1o_LBClY5lTCndKfSep9LAMI0S7Vxfp_vS6KOQ223j0lb8F2g5a7lZ94ww82gosbQb53cdnU3PCQNlu9HDM3koimatsnMW5r4mF0Tg_=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW19hpiT2D5BB1xfV-dtXEz6yg45TrIeueNd4EvfaAXbTuF-SL8Y-uTBZG0PfxkrzzdBpn40uDEUKHts-VDQ5PeEzc2QAd0OV5BKbzI5TMOn_hNAhkuuYcb5rHWvH_ohtJY_G-97GGY1JXTIEKOPglmrpJjl9IRH_V0581ROhmi4s6MncSTJc9IA=w640-h360-n-k-no",
    "name": "Boots Campground",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "buffalo-gap-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3bHi4W3osB8XdAf1_X_59t4SH_tnWmGxNd14Vvyg_VxSQsv3aBW7uguBHzWHFAEuAcKLxxzNCVGeycvCRt4l_uH8W-TARb2K0x9pFc779AJKIkQkxVJA-Xp4Jgj8J6PiyfDpSbTED-0qZI0_T4O-jx_zID7eKjDiouUzTIcJwYA0opR5GHrMi4Jg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1fSHRdR_0WQVh8pndIuQQBL2KHea9pRblhaxNCVyNPTSB6oXGuXe4NDA3Rx-1Z7meIkGeNS_RExNc3QB0c_ix1YD_o34CnVfj6dvBbNseRHRkMX3M0gAQGsgzc74ikBmHRIuzd6RqC0CpE2vvSWUUEZNZ7SdXXQR4S-fd3vdBCf1SWeEAxmwXMWQ=w640-h360-n-k-no",
    "name": "Buffalo Gap Campground - US Forest Service",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "buffalo-gap-guest-ranch": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1SCfBBAPLu8kuKfNhPPhVHOHwUqMSsYOqFkDkIP2K4gAFbMqESH51buK6l8WaHGof5DvpKPsTb6rbG039kcN8ZeHwYF-nZSDqFjwOj3EKI9clXvFA_twDgnjESuICddwzMfJVhNe1tDIHgxyliX8vImKdBJ1dQaEeMYosl9QZotbYoOkmotd5mEQ=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW03seLBjI-AELgxnrF1n69IZzs6zqchcNkbdPSz1jJAeEaXwRJNwT9k6Fn6nAtA6PyW1nkQU2WnUvr_MuGKiRcLxGW7sLk39ERmUq8NxPNAuLP31-ExSjm5EoZKRlY1l3rs4Cx13L8M_fb04-uG6nRm8vS4kQn1_FmaMp0VFaji3brKQNG-u05XHA=w640-h360-n-k-no",
    "name": "Buffalo Gap Guest Ranch",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "candlewood-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcG8LPT8YH9t8PPuQIqamGpDsjKxp-A4YSr7CgTaR6PsdJR26fdzY1WDou-S3jLb2nNcZjGO5iW28wr9oOnHjCpQowLlvEGAAxmXQ7tvutCey052fO5Puc_tTuRBVr3oiJqlkMb=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxLi_KhzNezDiXHbY9q5CNIdFer2qVB_xZNd8x44Gv0K_cUNYqLt2GyMyaWSl8KRQXz8YSHsdwLdhXQjf6RHDbOAWW_mjSLhanYrjYqjELonuz7KNu4NYUh8YFISuz9WEO8lb2NWHqqxab=w640-h360-n-k-no",
    "name": "Candlewood Suites Dickinson by IHG",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "comfort-inn-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSBQVy7xGgMlSMpUpcthgN5BoGoCWtjyIb25oZx4W0HIOdEiJ8c77_0lfP2okZEC8D7cEp578HX-l47tsKk2UhWr0Z2295i_Yf2vSUvnTbUVD6mWSzxJ-EXmGaDksEboyjGfzBzw=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdt6IwlWA-LWhc0V588-yfElj7XSUj2SErvgEKWWZ2jmbQwOS7I4J8uDiBNSBXwTaDgWKp1BcjTdX_BCJqY48iAiJXmPCqhjh3F5Zzag7oYtj9tYMEU2hi-xa5FpeTDc1AZNOCaKw=w640-h360-n-k-no",
    "name": "Comfort Inn Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "cottonwood-campground": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeCowrQyAwmwmFg9O2JgZy5ShLyPb9cp_2mDMtvZhrzsfV5wDaa9vDDmsFgKu6qGB9ydNCTjNAGYG4fhSSMxrNWPCxZj-ln0_1COwphwjDFKMWoQ-qX4gN5iETyBNV7l_9fM5gb=w640-h360-n-k-no",
    "name": "Cottonwood Campground",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "cowboy-inn": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2s4n0MqBcEd4ah2s3WiFClli-2R02e3teN3kNHhK7kwd5b5QnUVQomCVM91fueOrjFI2IP-wZMZqQeMvwOyOfJlUohelDzkJCwUJdequFlkFOg2zd9ZI9vB9vtfXfuYuqERRTPsfenQ89VzuAPv2QQWW_yG1rd4j1H_vaWFIer-cc8qkDst6x6=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyMuH9xSZP7QJMdQAqIzuVyA_fXhP4nUj3NK6o3EBIkaoFd9FHHSSSx-_JBK2kunoUHRsisUK2_3fGpOmmvy3NzqbBbXfEoE21ToYCqWiUOcF0WWMj9wjxzGImRxuE8_4Kug=w640-h360-n-k-no",
    "name": "Cowboy Inn",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "crossings-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxvIwbmX5fsdOb-uzxFUNQq3x5IeQ9996ljoP17X4gbWIyVVA304ALZKltnZjthjqNNnFdoIarUzYLmIAAINPdoR7Q6Ao3iwMj9YuXbbp-bagjL-kYgYj4HrYrLvIFcjWbiHu3=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWZTI_CAPeEW4dogY4i_ugmJXuTDxh48NiuEvBlEjX1U6LjjY1HRU4HX_uvkgMU2RlRiO4nzjhvxQBjw6WjVVHjV9N1d0yKjR2WMfH8tAIV2GaRTugLbzqtzBO9qXDgACMwJVL=w640-h360-n-k-no",
    "name": "The Crossings Campground",
-   "seen": "2026-12-02"
+   "seen": "2026-12-04"
   },
   "custers-cottage": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW29H09kLRb-Or_4HFBpmUAuxA1f0pndaZ9GlxMKCt1mJbwbsS0x5-hOLLCI1v8EGUyzBC2V027NCkbd1dQ8BszN-kX_MfXCmWbBKiS0FV7fiaqF6v6DNOD8yMLC2YuyHcnc7t5NnrEsGHOYpsJnW8A9pTAhS9tRCT1mH3fNbHfSh0XyqN8z97wZ=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3xbiCqyjViJ_YtAVsrLvm227tZxN5jdC4_X-aFav7rDUjw-KOh_Vao8TtuWjuz6JphEdChBlj3KXncx9iExTKXtg1C64KsoRijwtUgc6ciQCRgSgp5Fdupq8ma5W9fOeGOUHL-lGyecXI-AYv9wtOqS2eZYVHfHYDY9GkeI55wx-H7Xz3668jl=w640-h360-n-k-no",
    "name": "Custer’s Cottage",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "dakota-place-lodge": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcXeyBoeh_tOHyhsVxt2IH__73npAVRERd49di412AkGWfVwUKy5QJ4EMF4TNpARs7I4xg5wmjS9-klZM9CjcZwvt2h3R-98ecv_Y15gNDEx2hccBAi9ezthG2JdCUG_1nJ5VH-=w640-h360-n-k-no",
    "name": "Dakota Place Lodge",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "dickinson-inn": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLccO3FArEwMAEYtiC5q076rAQ4nuVANDC_umdKIVM2pohmJvKuQ1zaPzg_MOfK0_ZNi2mOqTxEiGQ-QN8BHCNfy3ZXplMh-zseLW555-xP0XLKaI7SGepPV0owXnPNUk210fG9VssY96L8=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRK9k_IzmbCsSEIhxjULP1K3olNO0vLG4ayRTXr6tuLa9xFhXLbPHezLIJ_ym-gKPLwZm1LYiiTuKfLNDCcdNeFBlgH_XZ_CDdjTylR2Ax_RzuUph-DlfdY7HmZaZCZA0e9TXunZxtnvE=w640-h360-n-k-no",
    "name": "Dickinson Inn",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "hampton-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv3bHLw7WDBZOQrz-vBstqWwb1zggI-p8C5GtWr5trGQt5NUHK_mW2hGBW5mk-RxA0uWva_khv89WNWbIoiV1jdNDWt1Dy_TxA-4D9gV2qtjHCiE7fa8jrYaP40_OZzNWWxI6X0oO0T9fB=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAN3fhoxQwkmBQTVjE4Bt3520QS9-vIV1zIwz6X5m3DJhzyQ0qlVLPRYpKaLxT0veXANWhqQ7gk7mUCPposMWlRu3IbaXwQ-wUURLABCp6j8GSdypPyCwfiV77hLsS9GjPkoGqBSs6j4s=w640-h360-n-k-no",
    "name": "Hampton Inn & Suites Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "hawthorn-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3LNdyFw08JnXt97m_ZgvXegFV10YaJjd6fc_IWTf0Tt4bqp3EQs-7EUfvK5LQixu7sAqIVVVaPWbH5DdfEEBcrPO2C5FacZa7ZOWupG3Zr5czr8XqizGC3frwCsDrB7fxk3FH5SrzsRan=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjMPvyRpoH2TeaaJCmy9NDHc9d0lE1QbaSLsJ1SWHpCJ2bOa6YqKssBr5IH1KOTHxNOCJkY_SuLOACoVD3cmzKgZf4gxE1EZteVNpm9q0h-emSStSNhGkxyUGm9q8V6VbNVkPh=w640-h360-n-k-no",
    "name": "Hawthorn Extended Stay by Wyndham Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "heritage-hotel": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUF1rdUOus4jybiTxzN392v-iESlzxp1uT7d7l9wP7S7zn48qpU-nnElMdmTN-4wy1tbLSWNtdjnEs4H2BzGDL1fZpnh8jhhueFXStc15-6zMHDBw8FXbke4FDr9HJeHIH7YFBhYb6Ww-Q=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLe24QI479aMoK7W1CCl-DA0bO6jWim_t1KFMXhdQpyQV054Lz-8ArFm15APUSBUFVXJHuktgpgqiZ9524Ay2AhewbCgNPSeipxYSbv4EttW6j5Y7Mk-Z4oPEMs0LV_H5iQrCIeho6Ui4515=w640-h360-n-k-no",
    "name": "Heritage Hotel and Suites",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "hie-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOtUGopz1DwKYVbt17jbZT1vt-8auGp0lZ6j_TTzs_2p5NLvrKbRaZpyPs-B446xQhK0XeI49iBHkKbz4Nl6r70WnRJhaFi2uzkiQUSC-1RATm3azrU9mUZC-EDfSXEsrQiJNfrg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFhg5vqtk5voy1bFRv5eb8SKCqeYLZASJA-lq-KNQ7ZBpFyttZGslWaThwXVP10HZQzBie0Uup7iqIZ4dXEYzzWcJQ2yLDxvE34qvNSp6bt74IMdYlI11S8Z5nasbxMHFNWXix=w640-h360-n-k-no",
    "name": "Holiday Inn Express & Suites Dickinson by IHG",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "hotel-1883": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLewJdGvjJ0JzguxZhdYn1KquXXpqY7xrVH1AkMea8Mwrs3wlY_gZZ8sf9HZf5Uk5J9eJJoY6IYBvEnCRPi4nczfJg_mqCWvOxn1ANHxGz1yP4sOMt7LwlA6u_Pkxa6ZJl_nHJ8DdFAyjcE=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9qrWLFnggoCJEKvHUBQ424_fISzujsiur4ZYkTZ0c7g71pNCEmpXscvwX78Bi5PlI-bk5ZtbBd27QQHRjvuzkE5vpkBLQMb9DzZ9zRIazc0nvw8oGworlJ2mFhpjGDNB0MxYKnJSIhIU=w640-h360-n-k-no",
    "name": "Hotel 1883",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "kings-guest-ranch": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2v_u1K9_2LsRrSRWNWT-rN200J7yOUQdg8ijXT8fBekpO6KO3K2rLQO-fe2FTIlrBBXT6hfBP1xF6W2OpfuxZJo07FXk-3ld9MvsaI9XocZ9Ma1aPVmLl83b8nkf8rqlOzl5Y-xWm4_2SG-1_E_3ZM2DrJ70QySqVDr7TcjIZ6QbqmSofokUnN5Q=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3CX2H26Z1pupBerMiaIh7APl7B2PAnoPCqo0wAteKBymSe93JmIP3TMAHT_8p9xBV-LCgzFb_bEnoE-Y2bBB_RvMvmIaBrOprm6UrjlYbItxfG8o7fypJSZzu9NaYpSa8aMbhkHQlDxf6PGpllq4Unc-Fcbc8IJXCRqIQX2Pwi8TZSfCjbuNCeCA=w640-h360-n-k-no",
    "name": "King’s Guest Ranch LLC",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "la-quinta-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyaih0SfaFRY2MDe8tvt9Wy-MjT3xUyWvePlq0ixhH4tk5clwVisaq7vc60v59stRtto66O6JPchIRvBqNZYoWHOrZ5vxJdgBWYMm2ZaKu4IYp6gpl0IjmdYPOgzBPlomw7uJmtG-66UU=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfV-Aun3Y7gQv4Z6Ul6TDA18UyTyxYd9tMcQIMjJjmzE0CF3Qv7IMlBiw-36idxqoCza868dXrpPnEIBEJ7b_xoEpTZ7yvZBORhbdAnaTXr83U2CUnuGTedVU_YSDyLLlOp6qeMOnMI-cKn=w640-h360-n-k-no",
    "name": "La Quinta Inn & Suites by Wyndham Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "microtel-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAI44W-oj83_DDEKLRoh04T-x5jGDT2xOgde_rhF-vQ9pernKx1awt3bTkBU4B7Ul6FDWM0Eyx74E3EmGHzCtMBF-tc340lyK2jbRZ-2XS1cTquhjIxI8Zp1ZjVVFDgvSwa_ZzBCk9rGpj=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLdurSh971w3hx1bHtEkBv7ZPItJMV2PC_3e4bwxsuzKfz8fs5hIwpqxfcl-vzccLqGSkj80w8UlFJ0c67OO6MhxVCQwyLC5eFusBKA-rfKw3GDpF0y8GNx3HXSuE6_uU0m8mAnZndIXn9Vg=w640-h360-n-k-no",
    "name": "Microtel Inn & Suites by Wyndham Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "my-place-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwW1RAjzwu6GEY4x4iG3jCmeCmJfBv6qeQd39XpXlJD7RJWxYBK2EwebfeYtQCBR9p_bfaXW_KsWmCNugsRMOzdPtFQ_A3oEEFvbtlcPST2EpzmteicpuuZfVbBCSsrfB0xQkPE346N11D=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLezMAc2ATb1t008rbygqV_7wQXEDAGual7stZMwH9llnlHgBrcy5WZNURQoDuc2V_xL3-vHxJUdB1sswfqo9DUOiBEgkVR3btZA29rOA7VWxEBKoPSuyrVVQHmE7C2_yfzTX3mRp6g2m5c=w640-h360-n-k-no",
    "name": "My Place Hotel-Dickinson, ND",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "red-roof-dickinson": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfckxw2qqsCwQVTjVA78GC1HiKAbqnZewujUPFc89sxmfsXL3f_QBeOlNX62XWpBZ8K6iQ1G5R38uuroOmz5G7A6dkt_h01qkZ9DHx-3tFD_T8zZFnruM2hDEeJzk0Ybr2Hkav7=w640-h360-n-k-no",
@@ -137,39 +137,39 @@
    "seen": "2026-12-03"
   },
   "roosevelt-grand-dakota": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3NSsTUpkLpNUECfqHjPo-R771UsG41mSUR5X-116qnt64-vJUmf9k1qK4eDl0KvKXr_RJRh5lsWtvKWFdlVfUNBaBzx47onkl_nn2vz4r3JlV2JrtiPWI-hqSH1gO0hCTj0N862hYMT7ZbLLqKCvNSY0gDM39wq8tZYeYS2wFzvLAp-wiEEV6HCg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVrXip-1MLETBw_DcMyyV2TgYRky6Ik570lHrIkX8oDH0DplM3zQ2_cmpj9yrZxpf3rv8ZJNEBW_1EWPZlWnQR-dHtQUqt5dQcx-DSSGKyNCvDTERghPID15yOx3aPlpTJX4njyPxqY8KV=w640-h360-n-k-no",
    "name": "Roosevelt Grand Dakota, SureStay Collection by Best Western",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "spirit-of-the-badlands": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2nDLZHouaKAsACI6GGbxzZZu47v9tNNthzIGLPUi8aNSmHnoPyuStS1iSv-4k6x33_zenA-rBYILWWQH_VL270lFZTqoPYp926X6NHkLeB2CM6LdcTZac1xJuRAvj-gEkIgJS38K_AAtl-_JhuYPkCojLgOIk_f5ztumtEpwF6HIUEv4N_cxJRgQ=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2mXwllyKx9qUT71tbg_RIcXyO4JyUXNwI24jzzEwzyXj4BFKZgrmDj9vJ1jhCvKf-IEX_7jDiZbr5VQUAGs52fY71q9JdjqtMFtqtW1Hi4nC9vU0qwmWFurJYqAUCxKT1hJkmuJHOIL025nEudt3NBqFNiknnhDw_URLZ7jQMfo57ovzQB9K2IZw=w640-h360-n-k-no",
    "name": "Spirit of the Badlands",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "towneplace-dickinson": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcr5-klg32m2iquXyOJEqasD1fraj2n1Rvfh7eXVZwN_txtYUFD1k0vD0Hvhhf5lhDhFBCl819sPJ0Uu-IBt69h0TBdmzigEqBjEx5QxJTBPkKmRrLw04OOF_AqTkY09dluBGOdpEDuCU0t=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhr1vGqM4T9DV1xIw-6fjP0fuUNCQgGXDxeNB4gRgMAb8cIvZ23WCGiW-tdlMRqYDOctThmu__BR3bmZhomlyNoy4kAlNnBvt5Atv2P2e8jQMuPbca9ThhlcjElhPefsRd_tw4PlGgRmw3=w640-h360-n-k-no",
    "name": "TownePlace Suites by Marriott Dickinson",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "trappers-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3AheEQtjz487uagnUyWHaxY2L_28npAP2zVhd7iChBtXbfOHxqBlSjfB_XUSUoJS8PdSEAwV8xcNa6uiGhe9nPbp1rzqgtKD6EAEdwTwVzSOU0cdGl0a9z0Ft_cvy4cSarVDbRKdn_09nEEh4ZfAWhoTfUOoTLrox8mzAKh3uw7-K3IAheDg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXrgkdbSYpjcQqmwshwC2nlPGNpDWQM4xoS9fE2POgaFO0-6dHwTUH_4cY7g4z2viV0IgUQ38gB77IA6-RToxiX8pc4X2-HICPLja5rfH66QKfGhhISGMFDK_Pn07x_n2VT612=w640-h360-n-k-no",
    "name": "Trapper's Inn Motel & Campground",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "trappers-inn": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3AheEQtjz487uagnUyWHaxY2L_28npAP2zVhd7iChBtXbfOHxqBlSjfB_XUSUoJS8PdSEAwV8xcNa6uiGhe9nPbp1rzqgtKD6EAEdwTwVzSOU0cdGl0a9z0Ft_cvy4cSarVDbRKdn_09nEEh4ZfAWhoTfUOoTLrox8mzAKh3uw7-K3IAheDg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXrgkdbSYpjcQqmwshwC2nlPGNpDWQM4xoS9fE2POgaFO0-6dHwTUH_4cY7g4z2viV0IgUQ38gB77IA6-RToxiX8pc4X2-HICPLja5rfH66QKfGhhISGMFDK_Pn07x_n2VT612=w640-h360-n-k-no",
    "name": "Trapper's Inn Motel & Campground",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "wannagan-creek-cabins": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW37cSG5ckgjc0LrHLTj0-wgQMaMT9egKgqm7c14Rr0-KNo6iTVa7uHK6aRy3J0ZxAUWOWrEQPbXGdua_3B9KvFt1MAABZfHhFlrhoJ10vrMqhJWC8v0PyCcE2vqrWTMVez3q9h6jPe32BgO7pgDVYFGR-t_rnU4a3nteFTHYrkslsrrFEBbFplm=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1aUPo0xQTGSB2Px4Sb2tkKYyNC0bRC_iU3aKlA1GDgz1C8cysn-Jjnn24GO-h-NAF6MpjMTBeo70U4z1RcTXm4l0Ia10J-C_Ht7NIt4Sx6KyhT12Cm4c1s2VYOVj-zpISvJKgGTGc97lfJAYGTbPMQFNf-IVmZkH7gw_upeG-rtpWiYFrynk63=w640-h360-n-k-no",
    "name": "Wannagan Creek Cabins",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "whispering-pines": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9gPfMBbBi0jazkxq1G6_hKJd0867rmbxsfWVb40ywBY0eBkYz0V4tmL9HQ4RB5IevWqhTIwPZB9PEQNKkzW_BW_bfo_Rrd1dvOgKvqnuR9tIuvoTCzrPVksLkkb7mcCD4X2MTA3NUcF-E=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnkngoAbP5yu_RzlKuuJ4u3paaFN6PQ6UnYQiGcazoGgC6iIiYWEfjfX_Tl02Bxc5WYHUouRsDSpfCwI5l7c-pYX4239OU4-4EdvXNhqxabSC2eShwA-Pw3gEYx2JMT2c1wJt6o4ybwKjt=w640-h360-n-k-no",
    "name": "Whispering Pines Campground",
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   }
  }
 }
