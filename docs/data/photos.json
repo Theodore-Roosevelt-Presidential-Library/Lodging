@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:46:31Z",
+ "generated_at": "2026-12-23T11:46:31Z",
  "note": "Images published by each property's own website or listing (or, failing that, the one Google shows for it), displayed from their servers. Not stored here.",
  "photos": {
   "amble-inn": {
@@ -41,11 +41,11 @@
    "checked": "2026-12-22"
   },
   "bar-x-guest-ranch": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh646g4KURunLE5FvI6oQQss4BAXTofyyRBr-XRCgJ4tSzVU-eIEDWbTIflovFuXzeXVjtEi-mlWNRvqVzsUavGWlA_DjpUqw5FvToZET8mSzAi4tU6zKN8fBW9xotrMBDFBQR7=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQlCVUpjTte8PgrA-518xQSVQWo0WvvzO8TPX-FgAOIYYrbpc1RLLcBEG3WuPqYKWLXtb0fe5UpOuLF7p3EVnYzH-pckUlCns9b7Nw7aKp3dhe0MOmDHJa9qYu9PUu93UEJvjS=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "baymont-dickinson": {
    "src": "https://www.wyndhamhotels.com/content/dam/assets/clientlibs/baymont/graphics/BU_generic_propertyimg.jpg",
@@ -61,18 +61,18 @@
    "checked": "2026-10-06"
   },
   "boots-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADQCkYDGSjbOPovyGLCF775mX96f9Xtfe-XtXKaUtAMzCYxC11FT6vD07vMXybpbxFVzh8lyAc-8HDelI3RX-oRjTFDhCcqilMEMrGD9LMPFv3WpeuHHkOBKTV_5nhTUzaX_JKp8Su1rviZ9LdIQsmhYanIExZj1yWgVyrCF967XN3i7BQOX2_t=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADP2YwlBuSjWinKyKdDLju0Ve8tLrTrgi4wABrhXbFxKiyrdu47BFqjBPIdSSIdJQS1UkzGPrzv_ExoDAW0Av49y4lIcAdZr-MukMY7-VhV240vFMeC8qQPIuUZWA390dUS1-wIwAdo4PjxKI0ahdd7XEskn1TTCfM8pjDbNoAqFAaAn005WnXL=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "buffalo-gap-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAGDLG4n5k11qhbqq1TPovHfYYfOvyNGig1xyQWI2PNlYAmp5TjuhALPJjennZ-gkToPLW9zzPI6wq9uUJ0Tcgg0HEKWpsue3hBdbS6tEhV9D8fztNLH2ZLseBBJQk5K0EoQdSZlwvxTKZDmV3b0iV-PS6rc6CnwLtKgWMrMhqvPWhsBABuV_VpOA=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABcdJr4DpG0Si1E1_Z9PiH5ZDwqIYspgi2sElKoMqpyfbTG1fJXtPAyzQ4xkMJ2Y9nKTcX-Ln2G9lfY5Rms4sf7JXjuDgZMQPDAlAY2SRJLiksI-Vs5RRFszZHvywOBI2xZ1SpG1WsHyqMa8BTmNMmSFKdO9384XBdlBX3GEl1qf_pQXX86eIrLEA=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "buffalo-gap-guest-ranch": {
    "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABmH1TU5vIISM-_O_jKy5cWWhG6laD_hUwoASxY_2BuOCSXco7BD4SsuU5Woz952GGbeq1y8LcZrE_pSZQ1z5fOaeJDHEQaFHfL0wDvYyZLLph4eNxoUgtfuT1iRdKoq9jcoOmVOBG-1eETj_ts9cDLwoKBZLdwhTS6X-799gxbOVHHViWfWHcsPw=w640-h360-n-k-no",
@@ -87,7 +87,7 @@
    "h": 360,
    "from": "maps",
    "place": "Camp On the Heart",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "candlewood-dickinson": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgpCaDgSyV4280uN5eQCdBfyC_f742fPuteFLvQDvob1fphp8Qrj4V2lbC1KsXKVthqgpYO9YRcQaTA8Jo5VjeuBxbYtmZtT_fHqb4ZDzLBfVTujBQKw4Q_1-lLBIhdgUrLnwOM=w640-h360-n-k-no",
@@ -102,7 +102,7 @@
    "h": 360,
    "from": "maps",
    "place": "Coal Creek Campground",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "comfort-inn-dickinson": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUGj265GWYnYXoxAFugbvSmTbz8z4nGjPXQuuCZMcTWxZcMerJwPTpixTr3Dwg5FjSTvYYU_p7qv4f4bfN8cDduTRrysXNLOricLVk46NGCHzDdinm19AxDOc2V5jLo8mNdEQNSg=w640-h360-n-k-no",
@@ -112,37 +112,37 @@
    "checked": "2026-12-22"
   },
   "cottonwood-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifvnNHSJ9Hmjx6u4ThJPv9qphkWHvvgBo7ChG56kQMp3p5_boY2zXBTy37DLxY3Q5CQfoGRb8y8hE-23r1SEYe-dCpvbIQAtSqjxQHvMXJFgDVW5idkIQ5aoylUEMjaO_anv0o=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguAm8h1DdDuhifRz0O28VnJwqQ-BBOp6dbnFMXR6BZbbS5yS7G-ymnUh3ulwAF10W-O2RkphwUm7-QjBvyLBNaAhnn6esoD338FIqKQj2dp6uERwIXxeE7Ci-qYv2ePf17QeNJ=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "cowboy-inn": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADdulrv5c10hB_aJ3KWuzzGFjf1ZRYaw7yHGGEQI-CrLvDJdbABMvCgxgiLzArUMTILDc4CU4H-7UItUj-QBLJ7dsLmR4tFf-bvekO1gGy99afiLQFsY3dxfDwzs-yLWyg9QKtsWo5qWQ5Mi3Eh7CQvAzrcB303GdnrC_0_Gh3dfoIzVESdJyZL=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACsMyuZZcIl7VKYC-mFaG07fciKPonFDhhGFLLmU4gwvn3k1lO7lOodBALZGvdJa7iS_GDljnTA2wMe8lcNTTA-yeqfKI446gFOdlcr7-1-YRovW7kcDl7TgAz7HkUbmeSX5zCMZr2lsJ9YPTTJ4gy_A8MgVrg-EmITVNKUtenYbhdSLwazHnNu=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "crossings-cabins": {
    "src": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1154377704705002857/original/d59a077a-454f-4e8a-95b2-66ecdd2c434c.jpeg?im_w=720&width=720&quality=70&auto=webp",
    "from": "listing",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "crossings-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTlbfpNmeLjhQC_D7ez5mV-dtlfgIdwF5lTLDBSm4ws1e_XiiDefbo8l-Sd-iAFtnLUVHUz32DCyroIpCXhXVmQxnA6vtuhjASDeP5nfXrCmKcRB3rbKsbbvRk3BFC5p9SWYHk=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whboop_B3L9B63BBmdzxFZaG8dKXIQz4kVt-5dXC9gzpoLD1tDbpT8P6lKujXjYkkC-7RzzTax1w5OoAeBChu11AO4wMaJdBkNMvb6WgCbQ823uhtQ1Sdmj63oM2E3M4z33fXVm=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "custers-cottage": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAp_Yuu5yknUn8Vw7xu44vzQ38nQJbK8p0dT7FONtXgyiMY5S-sJc6HLBk3hDmHoQ9FAJk1ldfSUxKY1AhaMI8w-PVwHhHQv02CJlRswZE13vgt1swej33XfFCHmuh84Bx-kxtI8ik2M7joOaH5AC2_cWJ3Do3OAlWegan9X1Lr49vvDi55Gbw0=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACD2XTet3svDT0oS5F_MtpLLn4Uh5nTwbeYHKoYA1HXEoa3qxLm8W_AfZ2tt4Ehjpbl_C9-jbkW0-O7cpcn1SWNMZj5-DTGDCVP2QsZbr8GasJPTRFTlOO2Dj6cvbD3psTN3WLfhdF1jdo1vNo9GOC4Y1pZaWyPY16-gh54FOAQskUogK2KHq_J=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "dakota-place-lodge": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjI8idGdd2unhCZW2qDpaTZdQgzqm25XWbLP3D2VjY7cZcYyob01EE5DxuNcN1C4iR0mj578EhNhP-U5NrGkjVlYqeABnYY1BJBsGHUP9hT1gCeK0V2if4yEfc1W7yeciz7Ozl=w640-h360-n-k-no",
@@ -165,7 +165,7 @@
    "h": 360,
    "from": "maps",
    "place": "Dry Creek Hideaway",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "elkhorn-quarters": {
    "src": "https://medora.com/wp-content/uploads/2022/03/Elkhorn-Feature-Image.jpg",
@@ -212,11 +212,11 @@
    "checked": "2026-12-22"
   },
   "kings-guest-ranch": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD439aqDdlKrwxjCxggIKu4Az89LSVP6GCKxuPLt-RvFs3uHhNsJus0vBoTLOd6VNFWOFjjCdDOGiX8sHw_u96ILE7OSjlK7ExyV-CVFnLL1NkY7acU19QtS9cxNCvQkIu3vchjS6w02jya8mM5oj5LkhNm3ZNma0oe5Sc_OHjK3EfUd7hELw22Kg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADa9qfNqRqCT72Nyl7o2RCT1bmjTWuVRRZQCwHfz3oZbTSq_d6mqryUk-kceqvKePvlwi21Dbp7RLZIODjcB9KiaPs4KLFuEJurAjaf8slj0jK9TiYq0qjdfuIcUh9I_dqLjaqxIeX0JcyVEwIGik0iVtvChekJJVe4Jq_yL8V9mvFWqrZGHJFwKQ=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "la-quinta-dickinson": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjScDzZjSYShOd8JhbgIdW5TkB_w-N-NKTwq4c7qroSHkdQuTFpVTR0AWx5NmX4sai-H5NvrcJjRFVW5r2-rbMpdsbTg6LgsB07HtVssJ_H7NNcjkO0guZ6uBlWGTnaPozklFef2g7MTUE=w640-h360-n-k-no",
@@ -265,7 +265,7 @@
    "h": 360,
    "from": "maps",
    "place": "North Park Campground",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "patterson-lake": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhencIPQgszHMhhEnRCPcfALxpMJjWEFjYGB9eALJCCKC2PkMw-93e1ux1xPV8xjRn5c900x2-3eNjnA_le44sOnaSS7QlXjuKMlxKfa-tjFMIKzssAfPN6ivFGMHCu9kGd5KSc3g=w640-h360-n-k-no",
@@ -273,7 +273,7 @@
    "h": 360,
    "from": "maps",
    "place": "Patterson Lake Recreation Area",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "pheasant-grove": {
    "src": "https://cdn.prod.website-files.com/6849a7f4a0d2c2a6fa37abf6/685d664b4914523e4f6eb3c9_Pheasant%20Grove%20Campground%20-%20North%20Dakota.png",
@@ -296,7 +296,7 @@
    "h": 1000,
    "page": "https://redtrailcampground.com/",
    "from": "page",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "roosevelt-grand-dakota": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCmnYcXQl9T8m3Rv7oQOZkMPCIANQRrQcIVWCCEiU3NqLztBvbGSIeNRyg5PnsA81uFUGPuFI5POZx-AqbM3QGXEt9Qz9NfKVDrGrTgVMUlNnSMHRSMfGmPmiTT46_YimcLNqtfTBLTcFd=w640-h360-n-k-no",
@@ -311,7 +311,7 @@
    "h": 360,
    "from": "maps",
    "place": "Rough Rider State Park",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "rough-riders-hotel": {
    "src": "https://medora.com/wp-content/uploads/2022/11/Rough-Riders-Hotel-1.jpg",
@@ -324,7 +324,7 @@
    "h": 360,
    "from": "maps",
    "place": "Roundup Group Horse Campground",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "spirit-of-the-badlands": {
    "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADp62zsuowtmyrspe7kBOX_IpR1TyglG8-Vbp5k6iYtdVsDjKyPPzoTWPr6dLD2ZIgLEJm2bGG1w4nidTnRBn4G14_nNUMVpHXg8XHg9CpfYXRoKKE23Zu0Kf3oslkW7asZ0YBNNgfGF0MP8do7BjR1MTV_45U6gTdLFyyxkyYwLSP7aazR1wXMYQ=w640-h360-n-k-no",
@@ -341,11 +341,11 @@
    "checked": "2026-12-22"
   },
   "trappers-campground": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAA8etVxwuoi4VmzA2OTflbSmNfqhvhRXuuvqb6Zjo80WqoMUrt-nBH7_nJQBfWlPmMKBVRsd3HYo1jieZlqLzTggl1caRLqzW84xd3NpRNNIJvniQm-kH_RKmg_Yqb5xJJU29DExhVkIDxs9hBnIRHYezVbFVFhX8vETkT-k_TjKIhk0lxtGg=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADcQfOfMvGotzn2Ci7sExVexPr4SpRfjBJvoO-R-HFe4EEciaVlF-6tdndw2cKXU2yCigdE86W3N9o67SZqZlEN_tg1ldTFPCmBmmCmjmS2B5LwYEvMqwxeJQagBQHfWEsfzjsguqcGb10vhwyhRYBSUnZ9SVq3TA0oCH22uE5FBpnB5VA6TA=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "trappers-inn": {
    "src": "https://images.getbento.com/accounts/3e4701ac16e86b8f1ce090ed04c87aef/media/PJJMsaSdWZKuqWx7AnWg_IMG_0276.JPG?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
@@ -361,21 +361,21 @@
    "h": 360,
    "from": "maps",
    "place": "Wannagan Campground",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "wannagan-creek-cabins": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC5xRW0TmDqpjzim-sVLuxDuzN474pP4M4kiAlSG6DwXMIMuXrgKy7-vb3xbJif0acvvqyHHmQ3_KKvC0azJQkSnl4nuiB2zxum4GntS_97d8cTGmMXG7_lhouEryvE_H1MTQmKFOuedagBx-qtH6QDRjUo_qQGTueEBCYlj960GEwFbJ_my1LM=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC1k2oH1RHi9qn1ObdhNNgxQNSAq84tmMzyQR3-VjzaZlQmOLaT7_WPIICBOVPPZToyiFF5XsZSljvx1K7idH82sxnOp_njqpGx1CPhM7rY8Xm3bYnxTY_7QYHBIUOxXBoFvHxpTD-t0PJf1zNZhbahBWkTlVi639guYlaGEloECYytlhjGmQpk=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "whispering-pines": {
-   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjBJclb00p5S0iHHseMgq3Edyk5c2ahudnJjWmr__JylXuG0ktZi1L9KVfmzdHLJPLNzvn23UQACIVb-I_ytL9osV18cwjQH2xUn9FnU1KJ36p2cEyV9KGt5EShf5IlRZ7VM0Crd1PiCksO=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTYSTcowj_a7F4Tm5oJ_CS5jfXrY197rQ_tyiWZcjfx35VOJEcMimq6bZNvnpAR4HOr3sPZoSo2mc3Cid6V4N3rCEaHo1AFC4ast3CGuYGwCMK6C6Ne4HJ2dCojllz6mqCsrLqUuRusy9g=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   }
  },
  "misses": {
@@ -384,28 +384,28 @@
   "buffalo-gap-campground": "2026-12-22",
   "buffalo-gap-guest-ranch": "2026-12-18",
   "candlewood-dickinson": "2026-12-22",
-  "coal-creek-campground": "2026-12-16",
+  "coal-creek-campground": "2026-12-23",
   "comfort-inn-dickinson": "2026-12-22",
   "cottonwood-campground": "2026-12-22",
   "crossings-cabins": "2026-12-22",
   "crossings-campground": "2026-12-22",
   "custers-cottage": "2026-12-22",
   "dakota-place-lodge": "2026-12-22",
-  "dry-creek-hideaway": "2026-12-16",
+  "dry-creek-hideaway": "2026-12-23",
   "hampton-dickinson": "2026-12-22",
   "hawthorn-dickinson": "2026-12-22",
   "hie-dickinson": "2026-12-22",
   "hotel-1883": "2026-12-22",
   "la-quinta-dickinson": "2026-12-22",
-  "north-park-campground": "2026-12-16",
-  "patterson-lake": "2026-12-16",
+  "north-park-campground": "2026-12-23",
+  "patterson-lake": "2026-12-23",
   "red-roof-dickinson": "2026-12-22",
   "roosevelt-grand-dakota": "2026-12-22",
-  "rough-rider-state-park": "2026-12-16",
-  "roundup-horse-camp": "2026-12-16",
+  "rough-rider-state-park": "2026-12-23",
+  "roundup-horse-camp": "2026-12-23",
   "spirit-of-the-badlands": "2026-12-22",
   "towneplace-dickinson": "2026-12-22",
-  "wannagan-campground": "2026-12-16",
+  "wannagan-campground": "2026-12-23",
   "wannagan-creek-cabins": "2026-12-22",
   "whispering-pines": "2026-12-22"
  },
@@ -420,79 +420,79 @@
    "name": "Roosevelt Chalet",
    "summary": "Home in Medora · 3 bedrooms · 7 beds · 2 baths",
    "src": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ0NzA5MjY5MzI0MTM1MzA0OQ==/original/ce77e7c6-91e3-4e02-b902-a9b230191907.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:1647955611953629978": {
    "name": "The L'Amour Loft",
    "summary": "Rental unit in Medora · 5 bedrooms · 10 beds · 1 bath",
    "src": "https://a0.muscache.com/im/pictures/hosting/Hosting-1647955611953629978/original/9e15feb5-7d2f-4426-a093-982160419e9e.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:1688532697492715707": {
    "name": "The Old West Hideout",
    "summary": "Cabin in Medora · 2 bedrooms · 4 beds · 1 bath",
    "src": "https://a0.muscache.com/im/pictures/hosting/Hosting-1688532697492715707/original/7bfc3d92-d007-4aba-8ee7-4799fa6a9848.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:1706929444431274600": {
    "name": "Prairie Rose Retreat",
    "summary": "Home in Medora · 2 bedrooms · 2 beds · 1 bath",
    "src": "https://a0.muscache.com/im/pictures/hosting/Hosting-1706929444431274600/original/eafc8a26-d2b1-42e2-a8fd-06d1b22a67a4.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:17766498": {
    "name": "King's Guest Ranch Vacation Heaven",
    "summary": "Camper/RV in Medora · 1 bedroom · 2 beds · 1 bath",
    "src": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTc3NjY0OTg%3D/original/39853614-6074-4178-adc5-b5458be9db55.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:19661290": {
    "name": "Scenic Buckhorn Ranch Cabin",
-   "summary": "Home in Medora · 3 bedrooms · 3 beds · 2.5 baths",
+   "summary": "Home in Sentinel Butte · 3 bedrooms · 3 beds · 2.5 baths",
    "src": "https://a0.muscache.com/im/pictures/49584411-5e2d-476e-a123-c0254118bf71.jpg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:32477653": {
    "name": "Roosevelt Suite of Dakota Place Lodge in Medora!",
    "summary": "Condo in Medora · 3 bedrooms · 6 beds · 2 baths",
    "src": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-32477653/original/d6b90e89-3b5a-486e-b534-49d73d69d106.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:35419952": {
    "name": "Badlands Suite of Dakota Place Lodge in Medora!",
    "summary": "Condo in Medora · 2 bedrooms · 4 beds · 1 bath",
    "src": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-35419952/original/d69af6f3-94fe-4955-a67b-abbcdc43f49d.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:48740439": {
    "name": "DAVIS CREEK CABIN --Medora, ND",
    "summary": "Cabin in Medora · 3 bedrooms · 5 beds · 1 bath",
    "src": "https://a0.muscache.com/im/pictures/d71ee5ee-5902-42ea-80e2-ebaf64b84dc9.jpg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:53457764": {
    "name": "Breath taking views!",
    "summary": "Cabin in Medora · 2 bedrooms · 4 beds · 2 baths",
    "src": "https://a0.muscache.com/im/pictures/miso/Hosting-53457764/original/963acf20-4023-4d3c-962b-7031de459f0e.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:573921940920496377": {
    "name": "Cozy Medora home for family gatherings and fun!!",
    "summary": "Home in Medora · 4 bedrooms · 11 beds · 3 baths",
    "src": "https://a0.muscache.com/im/pictures/miso/Hosting-573921940920496377/original/0b4b611b-a8f0-4879-8443-934593dc2e6d.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:686990376785014055": {
    "name": "Historic 3-bedroom home in the heart of Medora.",
    "summary": "Home in Medora · 3 bedrooms · 4 beds · 2 baths",
    "src": "https://a0.muscache.com/im/pictures/miso/Hosting-686990376785014055/original/237837bb-67d5-4659-8757-35ae71006965.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "airbnb:896877649297990845": {
    "name": "Medora Cabin - Trailhead of Maah Daah Hey",
    "summary": "Cabin in Medora · 3 bedrooms · 10 beds · 3 baths",
    "src": "https://a0.muscache.com/im/pictures/miso/Hosting-896877649297990845/original/a8d4532b-39b8-4021-aef3-20c4abd7d700.jpeg?im_w=720&width=720&quality=70&auto=webp",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   }
  },
  "searched": {}
