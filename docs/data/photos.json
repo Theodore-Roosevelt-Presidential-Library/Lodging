@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:43:53Z",
+ "generated_at": "2027-01-01T11:42:30Z",
  "note": "Images published by each property's own website or listing (or, failing that, the one Google shows for it), displayed from their servers. Not stored here.",
  "photos": {
   "amble-inn": {
@@ -45,7 +45,7 @@
    "h": 820,
    "page": "https://www.wyndhamhotels.com/baymont/dickinson-north-dakota/baymont-dickinson/overview",
    "from": "preview",
-   "checked": "2026-12-25"
+   "checked": "2027-01-01"
   },
   "boots-cabins": {
    "src": "https://static1.squarespace.com/static/5fbbe6327f712a4299581716/t/61574162e025470b310823cc/1633108322950/Boots+Campground+Pics_Final-0705+%286%29.jpg?format=1500w",
@@ -67,11 +67,11 @@
    "checked": "2026-12-30"
   },
   "buffalo-gap-guest-ranch": {
-   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADlcEYMJi2ySgIlmTT3QmMDUaQwDwcJVXMf_-0OdUa_R7Fyfodj8xuDiS4cv-yN5WfgfiglXigNtGoaKX8kSu-8FUZdCrmEDDteJxHG_B1e6oKPUZb97OLvoHmKUSBCvfbSCw2WCerC99UJpelMasPpi7-9Vqii36XQNs6M6WygO1aY7pXX0uayJA=w640-h360-n-k-no",
+   "src": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABCVYM1pPQFya_aP-xz0dLrO_rMzqvni7BZ6JHltPcp0z7qi7PYk7sScnb1eyxzQktBRKWDrIS77TsNsH2jVwv89BEzvWtERYj8T7lHk6dds0kcqtLBGlqxMz6gFRfGe5_jo9jHU0BGbWjpNd77Dst_VCjG23arGW7Q4Cs-X7Yozb5XKf7qTOOxnA=w640-h360-n-k-no",
    "w": 640,
    "h": 360,
    "from": "google",
-   "checked": "2026-12-25"
+   "checked": "2027-01-01"
   },
   "camp-on-the-heart": {
    "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxI-IJAo_EhFIaJ_z7jNn6tPlSnw2O0nDJuQSBvFLSdtI-WK24ANGDjXQVb_F5EaIF-h-ApaZrAXq9_0RoGKnfykxK--ix1O3tFwQB9Fj_1P-ZhiqU9vDbvXJUg6VcCm_5mIsZ=w640-h360-n-k-no",
@@ -359,7 +359,7 @@
   "badlands-motel": "2026-12-29",
   "boots-campground": "2026-12-29",
   "buffalo-gap-campground": "2026-12-29",
-  "buffalo-gap-guest-ranch": "2026-12-25",
+  "buffalo-gap-guest-ranch": "2027-01-01",
   "candlewood-dickinson": "2026-12-29",
   "coal-creek-campground": "2026-12-30",
   "comfort-inn-dickinson": "2026-12-29",
